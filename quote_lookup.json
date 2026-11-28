@@ -966,6 +966,18 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=63c926046d1bac3d2152c43c/execution-documents/6adf052cb3e7df9343003c83/ab3e7df6-20bc-4eff-82b9-48d91ecee69a-Invoice_105_2.xlsx"
   },
   {
+    "quoteId": "XQAMZFCL092624736M",
+    "exportsInvoiceValue": 57275.0,
+    "shipper": "vriti enterprises",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=688b5602c96619e80b1ecddf/execution-documents/6a96960c4202aea756e17da4/a4f94607-78bb-45e7-9708-7ceaa04f3497-invoice 18 usa.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626776M",
+    "exportsInvoiceValue": 12036.0,
+    "shipper": "Sutram Creations",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=63c926046d1bac3d2152c43c/execution-documents/6adf0cd72cbc0c016afc1635/87a42038-85aa-4a47-a219-949ab2643ede-Invoice_104_2.xlsx"
+  },
+  {
     "quoteId": "XQAMZFCL092625506M",
     "exportsInvoiceValue": 41312.1315,
     "shipper": "J&J ARONIA TRADING INC",
