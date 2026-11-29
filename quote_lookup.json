@@ -984,6 +984,36 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68887b4ec734b267a9719ca8/execution-documents/6ab122d687424c8d2a487265/d6b7818f-cccf-4707-ac51-d5548065b6bd-Aronia_Original_Invoice_RE15522_and_Packing_List_19550.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL112626954M",
+    "exportsInvoiceValue": 5280.0,
+    "shipper": "sabah khan",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67d9d08241956f7c88b98fe3/execution-documents/6ae81936170831629e8e9e44/6c25d229-9006-4279-ac3d-fa2174b5f980-Export Commercial Invoice-17th IMPORT-02_11_2026.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627324M",
+    "exportsInvoiceValue": 2526.93,
+    "shipper": "tradestart gmbh",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6894813e084d16113412e5fb/execution-documents/6af6e27a65a8316ec80922ae/fd889814-a0f0-4809-9464-71a200762b2f-Tradestart_Proforma_Invoice_EX-US-739.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626811M",
+    "exportsInvoiceValue": 2061.0,
+    "shipper": "hornbills international",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69cd12d44426d5368c6739ba/execution-documents/6ae08365dae19d6ba3146fe8/dabc96ca-61eb-4612-9903-1fe60acc7bb0-Hornbills_Appliances_Invoice_HORNBILLS-EX-003_and_Packing_List_Fixed.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626839M",
+    "exportsInvoiceValue": 5991.0,
+    "shipper": "cravium gourmet private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/execution-documents/6ae2f4b94fb4f0beeaa753ff/7c7be185-b61f-4305-a495-5f3bcd99b68a-Coffeeza_Invoice_EXP-26-27-00015_and_Packing_List_Fixed.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626895M",
+    "exportsInvoiceValue": 3176.0,
+    "shipper": "sj handicrafts",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=699add9a2b3e5b19c4f52d56/execution-documents/6ae357db645be49fe1556319/140bf47d-ea5c-4c9a-8f4f-529235cb8f48-Export Commercial Invoice - Excel_XQAMZLCL102626895M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL102625970M",
     "exportsInvoiceValue": 582.0,
     "shipper": "krishna prasath",
