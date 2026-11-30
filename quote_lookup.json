@@ -1014,6 +1014,30 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=699add9a2b3e5b19c4f52d56/execution-documents/6ae357db645be49fe1556319/140bf47d-ea5c-4c9a-8f4f-529235cb8f48-Export Commercial Invoice - Excel_XQAMZLCL102626895M.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL102626277M",
+    "exportsInvoiceValue": 459.8,
+    "shipper": "bmut ug - agur",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ab10a734515f92174c75bd0/execution-documents/6aca1012db2a45570dbe754e/5b84c4a8-fdab-4f58-89e2-5def538a5dff-Commercial Invoice_XQAMZLCL102626277M.XLSX"
+  },
+  {
+    "quoteId": "XQAMZLCL112627548M",
+    "exportsInvoiceValue": 43099.5,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6afff6aadeda4e73a0e54c23/47a9a5db-a281-4551-81fc-a09512ef2a78-INVOICE  PACKING LIST 204 XOOX LINEN BREINIGSVILLE.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627550M",
+    "exportsInvoiceValue": 53743.5,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6afffcec2faf3596897372e6/58c3bf0f-4225-4911-b0ce-4a29f5eeb12b-INVOICE  PACKING LIST 205 XOOX LINEN GREENCASTLE.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627698M",
+    "exportsInvoiceValue": 3261.53,
+    "shipper": "nikilko2017 ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69425e0247d324cfdc366591/execution-documents/6b06857ceaba7ed503ca5dc0/1417820d-9551-48e4-9c8b-6dfdf6ae86fa-Commercial Invoice_XQAMZLCL112627698M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL102625970M",
     "exportsInvoiceValue": 582.0,
     "shipper": "krishna prasath",
