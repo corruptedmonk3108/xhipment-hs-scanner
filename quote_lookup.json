@@ -1,11 +1,5 @@
 [
   {
-    "quoteId": "XQAMZLCL112627012M",
-    "exportsInvoiceValue": 3090.0,
-    "shipper": "mohd moris",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691c4f0040e6564aa28999e8/execution-documents/6ae97936c311489761dfeec5/4a8e3285-726e-4961-82e9-2d43af1a0aef-XQAMZLCL112627012M.csv"
-  },
-  {
     "quoteId": "XQAMZFCL102626537M",
     "exportsInvoiceValue": 219760.4,
     "shipper": "Shrimahaveer Home Furnish Expo Pvt. Ltd.",
@@ -300,6 +294,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b0449fa48a215a9b93cf9bf/bookings-docs/6b044a0748a215a9b93cf9d8/200888df-faa1-428f-a798-689af051e1aa.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL102626867M",
+    "exportsInvoiceValue": 678.2,
+    "shipper": "polyshri private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ae2dfed57d6a90d1891b827/execution-documents/6ae306a085141520bbdcbd44/747e39ef-54f3-4c32-9417-d9ae0f23cc14-Polyshri_US-26-7000001_Commercial_Invoice_and_Packing_List_consolidated.xlsx"
+  },
+  {
     "quoteId": "XQAMZAIR1126233679",
     "exportsInvoiceValue": 310.7,
     "shipper": "andrew",
@@ -340,12 +340,6 @@
     "exportsInvoiceValue": 84426.3,
     "shipper": "Euphotic Labs Private Limited",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69b2abe9afc035cf658d5186/execution-documents/6aa283f06463f372a0c2af8d/7e658cba-80b4-4191-bdb1-c1190a58313c-Export Commercial Invoice - Excel_XQFCL092625181 (1).xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626175M",
-    "exportsInvoiceValue": 13873.2,
-    "shipper": "meghala",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6807a40deda2a07ffd73e275/execution-documents/6ac76b35c856792315be5566/0cb0fcb8-1c1b-41d5-a756-1739cb534ec5-XQAMZLCL102626175M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL102626027M",
@@ -396,12 +390,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=65361d0abaaff8718950ced6/execution-documents/6aff083121903213e79a36f5/f09c0664-7a90-4322-8b5a-b30b6d79ed8f-Commercial Invoice_XQAMZAIR1126233251.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626601M",
-    "exportsInvoiceValue": 5519.03,
-    "shipper": "sellsphere llc",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ad7233f4f9569853375843a/execution-documents/6ad769994e4cd4e13d5c4e1d/ca08adab-202c-4d94-b739-e21cbdb22a6d-Bioparnon_Herbs_Invoice_13_and_Packing_List.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL092625505M",
     "exportsInvoiceValue": 20560.0,
     "shipper": "universal crafts incorporation",
@@ -420,6 +408,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68878ad3aeb81ce54cee284b/execution-documents/6ae98c3bcbb96278107bbb4a/4247f9fe-da72-4fea-929d-32e837747fb8-Commercial Invoice_XQAMZLCL112627022M.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL102626328M",
+    "exportsInvoiceValue": 176.09,
+    "shipper": "vivekanandan",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6acca9396b88bf366b508fa4/execution-documents/6acf1d34e9f19c9ed6f8c742/903343c4-925b-4a1d-835d-5e1dd43bff9e-Export_Commercial_Invoice_XQAMZLCL102626328M_fixed.xlsx"
+  },
+  {
     "quoteId": "XQLCL102626266",
     "exportsInvoiceValue": 8724.5,
     "shipper": "sesa care",
@@ -430,6 +424,12 @@
     "exportsInvoiceValue": 1991.0,
     "shipper": "SIERRA VITALIS WELLNESS PRIVATE LIMITED",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69e6127f3dbbf1d73ffd544b/execution-documents/6ac8ea4fc617550b9a78ab5a/967cb69b-72bf-409a-a982-406a8fc46dc5-Export Commercial Invoice - Excel_XQAMZLCL102626185M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626558M",
+    "exportsInvoiceValue": 7260.0,
+    "shipper": "new era export",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ad5b7e1a210f6c205c55277/execution-documents/6ad88a75aca0068f786ecf32/3857b7a8-b1e5-4e05-b8c6-8f79a9c37eb0-Export Commercial Invoice - Excel_XQAMZLCL102626558M.xls"
   },
   {
     "quoteId": "XQAMZLCL102626331M",
@@ -444,10 +444,10 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a50e9b55d836a7cfd2c3813/execution-documents/6aca29bef5982b9193384c5c/2da07643-d148-4b71-8dc1-d63937bec97d-Export Invoice Bluebird USD.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626020M",
-    "exportsInvoiceValue": 1248.8,
-    "shipper": "ahesanali kadival",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68107577043bf11af642e3ca/execution-documents/6ac08f2cdf34a6c234de8bff/210b39c3-f09a-4ccd-afca-c1e25092ae65-Export Commercial Invoice - Excel_XQAMZLCL102626020M.xlsx"
+    "quoteId": "XQAMZLCL112627012M",
+    "exportsInvoiceValue": 3090.0,
+    "shipper": "mohd moris",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691c4f0040e6564aa28999e8/bookings-docs/6ae97936c311489761dfeec5/a53593d8-46f3-4008-87be-1561b30a2edd.csv"
   },
   {
     "quoteId": "XQAMZLCL082624158M",
@@ -544,6 +544,30 @@
     "exportsInvoiceValue": 10655.0,
     "shipper": "Bluemoon Homes",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=645390587346be98cdf96c23/execution-documents/6ae076cabb1ab3e25412758e/88ea0154-0e7a-422d-aa18-e15832b7f983-Destination Invoice_XQAMZLCL102626806M_consolidated.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112626979M",
+    "exportsInvoiceValue": 2067.0,
+    "shipper": "ekabhumi superfood private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=695939d6423c93d250d87750/execution-documents/6ae83fed9cdfb23d829a8f59/23acd04a-3431-4abe-bdf0-7b1145b5a2dc-Export Commercial Invoice - Excel_XQAMZLCL112626979M.xlsx"
+  },
+  {
+    "quoteId": "XQFCL102626405",
+    "exportsInvoiceValue": 10000.0,
+    "shipper": "Herox US LLC",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6acf32824536bc7852425339/bookings-docs/6acf9859fb7e43a4be7e5c62/9d0a775e-74dd-4fbb-90df-744a14b5c8e5.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626175M",
+    "exportsInvoiceValue": 13873.2,
+    "shipper": "meghala",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6807a40deda2a07ffd73e275/bookings-docs/6ac76b35c856792315be5566/a4d434b6-5ef3-45c6-9864-e2449151b3c3.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626601M",
+    "exportsInvoiceValue": 5519.03,
+    "shipper": "sellsphere llc",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ad7233f4f9569853375843a/bookings-docs/6ad769994e4cd4e13d5c4e1d/4c160d53-c6a9-4574-b85c-0b7e8c23f2ab.xlsx"
   },
   {
     "quoteId": "XQAMZLCL092625658M",
@@ -1080,12 +1104,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6afc36baf49ec061b26ea8c3/execution-documents/6afc36bdf49ec061b26ea8f8/b4634163-b0c3-4900-89c2-7a2f666039f2-Commercial Invoice_XQAMZAIR1126232189.xlsx"
   },
   {
-    "quoteId": "XQAIR112627720",
-    "exportsInvoiceValue": 5442.84,
-    "shipper": "New Leaf Products",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=667d9926acbfcb1fb0676fe9/execution-documents/6b06cd80955dc1c0bbbdcdd5/9f5a003d-cc90-4f92-83b3-abcbecdd3987-Commercial Invoice_XQAIR112627720.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL102626598M",
     "exportsInvoiceValue": 2707.89,
     "shipper": "beyound gmbh c/o fulfillment box",
@@ -1288,12 +1306,6 @@
     "exportsInvoiceValue": 315.0,
     "shipper": "hbkenterprise",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=686691a9c07d2c7c407a0b8c/execution-documents/6ae347e406d84513f057d15a/21e3fc54-bd1f-4982-8de2-47949ed7dbf2-XQAMZLCL102626886M.xlsx"
-  },
-  {
-    "quoteId": "XQFCL102626405",
-    "exportsInvoiceValue": 10000.0,
-    "shipper": "Herox US LLC",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6acf32824536bc7852425339/execution-documents/6acf9859fb7e43a4be7e5c62/40af08d0-c48b-40f3-96e6-3f989afc1f71-Dexinwei_Invoice_DXW-PI-2026082701_and_Packing_List up.xlsx"
   },
   {
     "quoteId": "XQAMZLCL102626775M",
