@@ -570,6 +570,24 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ad7233f4f9569853375843a/bookings-docs/6ad769994e4cd4e13d5c4e1d/4c160d53-c6a9-4574-b85c-0b7e8c23f2ab.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL102626832M",
+    "exportsInvoiceValue": 2745.1,
+    "shipper": "anshul c/o fba sunny sadh",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68287776586fa2a9a7251d9c/execution-documents/6ae1c05a3d6c7fba869474e4/4f31d04d-d30b-4200-8650-dffc2d38ea93-1.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL112627449M",
+    "exportsInvoiceValue": 30452.7,
+    "shipper": "rig cosmetics limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6afb1f060441c15d60e1424e/execution-documents/6afd4b149dbf550a5a7f315d/fbf665a1-ff2b-421a-bd29-bce8aa17752a-Export Commercial Invoice - Excel_XQAMZFCL112627449M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627058M",
+    "exportsInvoiceValue": 24510.57,
+    "shipper": "Solino Home",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64a6af4fb03bfab1854edcb1/bookings-docs/6aeaf35abd800d6f470770ef/7bcde13f-450b-49e1-8fa7-c5450dd15ff9.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL092625658M",
     "exportsInvoiceValue": 1365.15,
     "shipper": "pinky c/o humming herbs",
