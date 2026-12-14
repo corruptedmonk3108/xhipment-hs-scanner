@@ -12,6 +12,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=63a43a7560ce26e635ec2dcd/execution-documents/6ad5c768edb8644f6fab246a/59b91429-d5bd-45b7-9d30-25f651095497-XQAMZFCL102626537M.xls"
   },
   {
+    "quoteId": "XQAMZLCL092625119M",
+    "exportsInvoiceValue": 10322.3,
+    "shipper": "Parts World LLC",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=65ebfe1840ae489b155dfe16/execution-documents/6aa1249e63977ffd66c865e8/9a804522-5068-4005-86de-e545393cda09-Jumps_Auto_Invoice_CI2600000763.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL102626764M",
     "exportsInvoiceValue": 5584.0,
     "shipper": "woody24into7",
