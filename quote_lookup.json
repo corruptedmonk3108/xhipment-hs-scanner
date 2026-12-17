@@ -66,12 +66,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6aec5a3c4bee88524124e0fe/af6f17d5-06cc-4e61-b431-e09ca4b68e09-Invoice No.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626417M",
-    "exportsInvoiceValue": 15522.72,
-    "shipper": "hem corporation pvt",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a97db27dae80ac7f48627f1/execution-documents/6acf7a9e5e79ce9f16904d93/85588b1e-e939-498d-80bd-9607b0d19951-TAAF INVOICE 237.xlsx"
-  },
-  {
     "quoteId": "XQLCL102626103",
     "exportsInvoiceValue": 2820.0,
     "shipper": "yutika natural private limited",
@@ -96,6 +90,18 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a9a70a9b06fd2d119b6fd4e/bookings-docs/6a9fd3c26631ed7e42066730/3aeb0450-0f44-422c-b638-96c9d5b2e09c.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL102626941M",
+    "exportsInvoiceValue": 17750.7,
+    "shipper": "delta / new leaf",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=690b7faea346c7e7274e5335/execution-documents/6ae5a171196d59526b59a039/0519b202-78c6-4f6c-b863-fef662335e37-Export Commercial Invoice - Excel_XQAMZLCL102626941M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627804M",
+    "exportsInvoiceValue": 2633.69,
+    "shipper": "jonathan riches",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ab2456997060c730139d2e6/execution-documents/6b0a79f5dad3dc62da172b1c/0f6865a4-869d-4211-9773-d1b2329e492a-Export Commercial Invoice - Excel_XQAMZLCL112627804M.xlsx"
+  },
+  {
     "quoteId": "XQAMZFCL112627259M",
     "exportsInvoiceValue": 90346.0,
     "shipper": "Madan Mohan textiles",
@@ -106,6 +112,18 @@
     "exportsInvoiceValue": 1102.71,
     "shipper": "dom ventas india pvt ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a43569e6e1c926a9e2aff2b/execution-documents/6abde6c3bed185ad82126352/efd9927f-db55-4756-b506-d15932d24385-Export Commercial Invoice - Excel_XQAMZLCL092625956M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL122627948M",
+    "exportsInvoiceValue": 4061.26,
+    "shipper": "ecom stream ltd/hsp couriers",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b106d2cfdf852514ac2d831/execution-documents/6b1113ce829d009f93d1e37e/161f5842-626d-4b4b-9235-9f85e7905eb5-Export Commercial Invoice - Excel_XQAMZLCL122627948M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627848M",
+    "exportsInvoiceValue": 3637.99,
+    "shipper": "millbank trading uk limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=698dab3ff1f1ee58570f5efe/execution-documents/6b0db32525f1deec8bf8f343/62e8f0af-b96d-459d-9765-192ea2e9ffc2-Export Commercial Invoice - Excel_XQAMZLCL112627848M.xls"
   },
   {
     "quoteId": "XQAMZLCL092625957M",
@@ -130,6 +148,12 @@
     "exportsInvoiceValue": 65209.5,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6afc3d7bf49ec061b26f6234/0b21d6de-3b0f-4bce-a6d6-94d886389c81-Import Commercial Invoice - Excel_XQAMZFCL112627427M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627711M",
+    "exportsInvoiceValue": 2843.6,
+    "shipper": "henry watson's potteries ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69d77f5e32c06081c8eb03c4/execution-documents/6b06bfbe05d8a495dabaee00/92ef1f1e-9594-477d-bde1-35960f84fb22-EXPORT Commercial Invoice_XQAMZLCL112627711M.XLSX"
   },
   {
     "quoteId": "XQAMZAIR1226236504",
@@ -274,6 +298,18 @@
     "exportsInvoiceValue": 38747.0,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b0e9e870020e0fa5e4e2db2/fa1ffbe1-d7ad-46ac-9cb1-e1f1c456fccd-Import Commercial Invoice - Excel_XQAMZLCL122627876M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL122627939M",
+    "exportsInvoiceValue": 1814.0,
+    "shipper": "kyzen media ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69fc71b5c8a4314d74bcf5af/execution-documents/6b10574af1b9340c854d356d/200fff77-8a6f-40dd-8c0c-9ff2f47898ac-EXPORT Commercial Invoice_XQAMZLCL122627939M.XLSX"
+  },
+  {
+    "quoteId": "XQAMZLCL112627736M",
+    "exportsInvoiceValue": 9049.55,
+    "shipper": "millbank trading uk limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=698dab3ff1f1ee58570f5efe/execution-documents/6b07228905d8a495dae77ee9/963e5fec-0f10-43b8-bf40-8129c65b68d3-Export Commercial Invoice - Excel_XQAMZLCL112627736M.xls"
   },
   {
     "quoteId": "XQAMZLCL082624706M",
