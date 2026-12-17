@@ -312,6 +312,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=698dab3ff1f1ee58570f5efe/execution-documents/6b07228905d8a495dae77ee9/963e5fec-0f10-43b8-bf40-8129c65b68d3-Export Commercial Invoice - Excel_XQAMZLCL112627736M.xls"
   },
   {
+    "quoteId": "XQAMZLCL112627695M",
+    "exportsInvoiceValue": 9044.067413,
+    "shipper": "wills international ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=689619a5ef8b79c9d9f71629/execution-documents/6b068324a57b5484321d2432/490a3d97-a48c-46ba-930f-9be8ae04f701-EXPORT_Commercial_Invoice_XQAMZLCL112627695M_3012_units.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL082624706M",
     "exportsInvoiceValue": 1662.36,
     "shipper": "hunsa corp",
