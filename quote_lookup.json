@@ -462,6 +462,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ae0b015a5396863df8a5765/execution-documents/6ae1a1d344ed495a0ad5f70d/6ec6c755-28f2-4326-9161-59c4b256248e-Export Commercial Invoice - Excel_XQAMZLCL102626838M.xlsx"
   },
   {
+    "quoteId": "XQAMZFCL102626555M",
+    "exportsInvoiceValue": 31073.0,
+    "shipper": "detilish rugs",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6ad5ff0ea512552681fa5e83/8383138e-5b8e-48cf-80b9-c882bd95d5cf-XQAMZFCL102626555M_INVOICE.xlsx"
+  },
+  {
     "quoteId": "XQAMZAIR1126232277",
     "exportsInvoiceValue": 4792.4,
     "shipper": "BIOWEAVES RETAIL LLP",
@@ -472,6 +478,12 @@
     "exportsInvoiceValue": 10000.0,
     "shipper": "Herox US LLC",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6acf32824536bc7852425339/bookings-docs/6acf9859fb7e43a4be7e5c62/6da03b82-8d77-4228-8e53-e4bb768dc198.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627247M",
+    "exportsInvoiceValue": 20580.0,
+    "shipper": "Global Exim",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=664602ea5d52248b7e4aad43/execution-documents/6af41a4654e59d16ad809ecc/9b4bb656-a9cb-4096-b851-fe86075f2ea2-Import Commercial Invoice - Excel_XQAMZLCL112627247M.xlsx"
   },
   {
     "quoteId": "XQAMZAIR1226238626",
@@ -508,6 +520,24 @@
     "exportsInvoiceValue": 1053.6,
     "shipper": "we are shyne ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68913e16649d5b1fc0cf3429/execution-documents/6b1896a741fd2303b21befbd/a2ebc983-b49b-4dc8-8904-23019d21cad0-CI XQAMZAIR1226238475 (we are shyne ltd).XLSX"
+  },
+  {
+    "quoteId": "XQAMZLCL112627541M",
+    "exportsInvoiceValue": 669.2,
+    "shipper": "care4u-enterprise",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ae9ad31416f307400ddfa3f/execution-documents/6aff2ea321903213e79bc21c/7e771df3-d0e3-42fb-8d04-c36b587c082a-EXPORT Commercial Invoice_XQAMZLCL112627541M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627059M",
+    "exportsInvoiceValue": 9081.64,
+    "shipper": "herbs nutriproducts pvt. ltd.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aca2c4643de15adc395fab6/execution-documents/6af6c15882bb7b49bafee5e1/2ea436a0-bcf2-4c04-b4ee-7a630adaa529-Export_Commercial_Invoice_XQAMZLCL112627059M_with_Weights.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627303M",
+    "exportsInvoiceValue": 755.4,
+    "shipper": "HRIDAY INDUSTRY",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64e996b33f6b16436ceb8294/execution-documents/6af5d689fed35899488c3725/48b835f2-9a7c-4607-a343-c7fec72217c5-Import Commercial Invoice - Excel_XQAMZLCL112627303M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL102626836M",
