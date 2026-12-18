@@ -540,16 +540,34 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64e996b33f6b16436ceb8294/execution-documents/6af5d689fed35899488c3725/48b835f2-9a7c-4607-a343-c7fec72217c5-Import Commercial Invoice - Excel_XQAMZLCL112627303M.xlsx"
   },
   {
+    "quoteId": "XQLCL092625794",
+    "exportsInvoiceValue": 17300.0,
+    "shipper": "Alviora d.o.o.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/bookings-docs/6ab6e2529d22bcf30ea9813c/01b7af4d-6889-4c87-9012-ebb964c4a40e.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL102626836M",
     "exportsInvoiceValue": 1412.4,
     "shipper": "rahul v",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=680ce9c993dca682d13ed157/execution-documents/6ae1a1590c65bf4fb79e592e/c99a325c-139a-41bc-8eb9-279a5ecd7f21-Export Commercial Invoice - Excel_XQAMZLCL102626836M.xlsx"
   },
   {
+    "quoteId": "XQLCL092625794",
+    "exportsInvoiceValue": 17300.0,
+    "shipper": "Alviora d.o.o.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/bookings-docs/6ab6e2529d22bcf30ea9813c/943bbb46-29ec-4eae-a80b-907c44cb59e0.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL102626835M",
     "exportsInvoiceValue": 2940.0,
     "shipper": "cravium gourmet private limited",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/execution-documents/6ae192fe5093b2f24d0d2e32/973aa18e-54d1-46e8-a502-882b3f585ce3-Export Commercial Invoice - Excel_XQAMZLCL102626835M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL092625793M",
+    "exportsInvoiceValue": 34020.0,
+    "shipper": "herbs nutriproducts pvt. ltd.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=688393dd0a1cd3a1adfa833f/bookings-docs/6aba2e2b062344ff5d11c336/3f1e2d07-fa12-4d6d-a143-4ec233f42f3e.xlsx"
   },
   {
     "quoteId": "XQAMZAIR1126235045",
@@ -730,18 +748,6 @@
     "exportsInvoiceValue": 14142.0,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6adb2091fbafe4ff3c21c3e9/99fa799f-b11e-436a-a583-8b0c24c66c68-Import Commercial Invoice - Excel_XQAMZLCL102626723M.xlsx"
-  },
-  {
-    "quoteId": "XQLCL092625794",
-    "exportsInvoiceValue": 17300.0,
-    "shipper": "Clavera d.o.o.",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/bookings-docs/6ab6e2529d22bcf30ea9813c/01b7af4d-6889-4c87-9012-ebb964c4a40e.xlsx"
-  },
-  {
-    "quoteId": "XQLCL092625794",
-    "exportsInvoiceValue": 17300.0,
-    "shipper": "Clavera d.o.o.",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/bookings-docs/6ab6e2529d22bcf30ea9813c/943bbb46-29ec-4eae-a80b-907c44cb59e0.xlsx"
   },
   {
     "quoteId": "XQLCL102626896",
@@ -928,12 +934,6 @@
     "exportsInvoiceValue": 1588.6,
     "shipper": "sj henderson fulfilment ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ab5020459073fb46583d53d/execution-documents/6ab5020759073fb46583d574/a625d7d4-d4cc-426c-a507-d1e2b278c09c-Commercial Invoice_XQAMZAIR0926215493.XLSX"
-  },
-  {
-    "quoteId": "XQAMZLCL092625793M",
-    "exportsInvoiceValue": 34020.0,
-    "shipper": "herbs nutriproducts pvt. ltd.",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=688393dd0a1cd3a1adfa833f/execution-documents/6aba2e2b062344ff5d11c336/ede9f4da-2a60-41aa-bc05-aa219a9538d3-Export_Commercial_Invoice_XQAMZLCL092625793M_with_Weights.xlsx"
   },
   {
     "quoteId": "XQAMZLCL112627324M",
