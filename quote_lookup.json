@@ -432,12 +432,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6ab535b3f341d4f7b2d50f33/786658d4-7215-44d1-8a0a-474d9fd01bc3-Import Commercial Invoice - Excel_XQAMZFCL092625744M.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626506M",
-    "exportsInvoiceValue": 9300.0,
-    "shipper": "shubham swami_bobby",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6944099cd92ae2ba7369ee1d/bookings-docs/6ad30f183aba8b8fc54fe116/b3cee366-4b3d-4684-b324-c0f71525e617.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL102626532M",
     "exportsInvoiceValue": 2904.96,
     "shipper": "abc technologies",
@@ -448,12 +442,6 @@
     "exportsInvoiceValue": 14668.5,
     "shipper": "Katyani Exports (SVA Organics)",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6413ea6386f8f3d27a499d64/execution-documents/6ae56d9decbb94c67ffe6072/bb6dd532-e9de-4b4d-aae4-bd8f17e52991-Commercial Invoice SAN Group Biotech USA Inc.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626682M",
-    "exportsInvoiceValue": 13624.1,
-    "shipper": "muhammad talha yousaf",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69cba66fc86af54d9e759e81/bookings-docs/6ada1418ec4d123502073eae/9297cac3-d2b3-4d64-bbdf-6a193d80462d.xlsx"
   },
   {
     "quoteId": "XQAMZLCL102626838M",
@@ -562,12 +550,6 @@
     "exportsInvoiceValue": 2940.0,
     "shipper": "cravium gourmet private limited",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/execution-documents/6ae192fe5093b2f24d0d2e32/973aa18e-54d1-46e8-a502-882b3f585ce3-Export Commercial Invoice - Excel_XQAMZLCL102626835M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL092625793M",
-    "exportsInvoiceValue": 34020.0,
-    "shipper": "herbs nutriproducts pvt. ltd.",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=688393dd0a1cd3a1adfa833f/bookings-docs/6aba2e2b062344ff5d11c336/3f1e2d07-fa12-4d6d-a143-4ec233f42f3e.xlsx"
   },
   {
     "quoteId": "XQAMZAIR1126235045",
@@ -780,18 +762,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a6cfad60b210b310fac49f1/execution-documents/6a8704bdd0e3d67e90befd36/f14495a4-dfec-49ae-8211-edc8b510abbe-Export Commercial Invoice - Excel_XQAMZLCL082624353M (1).xlsx"
   },
   {
-    "quoteId": "XQLCL112627180",
-    "exportsInvoiceValue": 21200.0,
-    "shipper": "URVI GmbH",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68663af52bf662700ce86cb6/bookings-docs/6aeed51f114bbc7f65055219/69852a06-8571-4641-b68c-0980e2fa7a45.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626934M",
-    "exportsInvoiceValue": 99.0,
-    "shipper": "oytra",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6825870ff1331ede7e3d65fc/execution-documents/6ae81820170831629e8e96d7/f756a1e4-c901-46dd-a79e-ceab194eef0f-Export Commercial Invoice - Excel_XQAMZLCL102626934M_consolidated.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL112627254M",
     "exportsInvoiceValue": 86582.0,
     "shipper": "Madan Mohan textiles",
@@ -912,12 +882,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ab5020459073fb46583d53d/execution-documents/6abc1e8ba958855db9bcc2f9/452b65fa-3976-4a2f-b441-12f2cf1fcd46-Commercial Invoice_XQAMZAIR0926217380.XLSX"
   },
   {
-    "quoteId": "XQAMZLCL102626396M",
-    "exportsInvoiceValue": 2527.2,
-    "shipper": "anshul c/o fba sunny sadh",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68287776586fa2a9a7251d9c/execution-documents/6acf60831a2bf6caa2b171cd/447bf863-e209-415a-96e8-57515baf887d-XQAMZLCL102626396M.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL102625999M",
     "exportsInvoiceValue": 2907.2,
     "shipper": "brainmart",
@@ -940,12 +904,6 @@
     "exportsInvoiceValue": 2526.93,
     "shipper": "tradestart gmbh",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6894813e084d16113412e5fb/execution-documents/6af6e27a65a8316ec80922ae/fd889814-a0f0-4809-9464-71a200762b2f-Tradestart_Proforma_Invoice_EX-US-739.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102625977M",
-    "exportsInvoiceValue": 13496.39824,
-    "shipper": "vijay kumar lamba",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67a5d5bb19a3ffd48f010b03/bookings-docs/6abe16285cb5ddc953ed62eb/3046ea5e-4baf-45d7-ad32-3c79869550e3.xlsx"
   },
   {
     "quoteId": "XQAMZLCL102625970M",
