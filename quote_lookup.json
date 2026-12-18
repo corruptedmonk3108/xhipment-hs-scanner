@@ -582,12 +582,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64a6af4fb03bfab1854edcb1/bookings-docs/6aeaf35abd800d6f470770ef/7bcde13f-450b-49e1-8fa7-c5450dd15ff9.xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1226236775",
-    "exportsInvoiceValue": 1347.61,
-    "shipper": "stephensons online ltd",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a5f8502188d68bcfc2142bd/execution-documents/6b0ff779f1b9340c85362987/3cd71b7d-ee88-4f8a-b789-dfcd20d4a293-Commercial Invoice_XQAMZAIR1226236775.XLSX"
-  },
-  {
     "quoteId": "XQAMZAIR1226236874",
     "exportsInvoiceValue": 508.8,
     "shipper": "andrew",
