@@ -780,12 +780,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69ce2c6ffa5367b10798b4cc/execution-documents/6acdbac08691445d03348ce9/13d7f44a-2aff-4a62-8da2-19d3a3c52ce7-JPT_Enterprises_Invoice_and_Packing_List_.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626883M",
-    "exportsInvoiceValue": 5031.22,
-    "shipper": "Aarush International",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=653899e79e77bb218ca94725/bookings-docs/6ae4168b6a7f19e466d69147/c7f06b07-3ba8-48f9-b64e-f1314bb8b509.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL112627254M",
     "exportsInvoiceValue": 86582.0,
     "shipper": "Madan Mohan textiles",
