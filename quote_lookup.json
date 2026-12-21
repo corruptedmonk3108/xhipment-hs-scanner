@@ -24,12 +24,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6aec24c5b5aefcfb0a544e81/a3ea0b70-a441-4632-b8ec-5406c9c2fa52-Invoice No.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627095M",
-    "exportsInvoiceValue": 138841.54,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6aec2543e3e94f3815a68f5f/65e99311-b02f-4f30-9553-64ef23cb60da-Invoice No.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL112627254M",
     "exportsInvoiceValue": 86582.0,
     "shipper": "Madan Mohan textiles",
@@ -58,12 +52,6 @@
     "exportsInvoiceValue": 45810.75,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6accb336bfe39fc262587d69/bddd3f41-8fc3-43fd-a5b0-8e25110b011c-XQAMZLCL102626306M.xls"
-  },
-  {
-    "quoteId": "XQFCL112627105",
-    "exportsInvoiceValue": 158883.42,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6aec5a3c4bee88524124e0fe/af6f17d5-06cc-4e61-b431-e09ca4b68e09-Invoice No.xlsx"
   },
   {
     "quoteId": "XQLCL102626103",
@@ -510,12 +498,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/bookings-docs/6ab6e2529d22bcf30ea9813c/943bbb46-29ec-4eae-a80b-907c44cb59e0.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626835M",
-    "exportsInvoiceValue": 2940.0,
-    "shipper": "cravium gourmet private limited",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/execution-documents/6ae192fe5093b2f24d0d2e32/973aa18e-54d1-46e8-a502-882b3f585ce3-Export Commercial Invoice - Excel_XQAMZLCL102626835M.xlsx"
-  },
-  {
     "quoteId": "XQAMZAIR1126234449",
     "exportsInvoiceValue": 10510.5,
     "shipper": "fashionking brands pvt ltd",
@@ -556,6 +538,24 @@
     "exportsInvoiceValue": 5330.0,
     "shipper": "himanshu lakhani",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=653ba8e9f6b885ea6afa866c/execution-documents/6afc0574434904f109ca7ac7/8b039275-e5f9-4489-98f6-b260155bff63-Export Commercial Invoice - Excel_XQAMZLCL112627408M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZAIR1226240265",
+    "exportsInvoiceValue": 579.6,
+    "shipper": "clarimond ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b1a1df31e928bf28b278a8f/bookings-docs/6b201a6137d8c644d4c4041d/3d17311a-cd08-4c47-a904-e574119c00ce.XLSX"
+  },
+  {
+    "quoteId": "XQAMZAIR1226240736",
+    "exportsInvoiceValue": 1168.8,
+    "shipper": "jonathan francis",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a8334b3f176715f6e481120/execution-documents/6b225f2e3b2a53caf2900058/913907c6-65de-4fdf-9db3-0ec482c70615-CI XQAMZAIR1226240736 (jonathan francis).XLSX"
+  },
+  {
+    "quoteId": "XQAMZAIR1226240530",
+    "exportsInvoiceValue": 418.2,
+    "shipper": "andrew",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a8b213fa034c38710d50012/execution-documents/6b21e42ce1b76c044200176f/9142a830-ec90-4b1a-a8ed-1a686c9b5d22-CI XQAMZAIR1226240530 (andrew).xlsx"
   },
   {
     "quoteId": "XQAMZAIR1126235045",
@@ -654,6 +654,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a7b130f4a8642722f499d1f/execution-documents/6aa4f76547277fcbbef72c08/a3915d43-4968-43c6-93ae-022263b241b0-Export Commercial Invoice - Excel_XQAMZFCL092625281M.xls"
   },
   {
+    "quoteId": "XQAMZFCL112626971M",
+    "exportsInvoiceValue": 72996.7,
+    "shipper": "dom ventas india pvt ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a43569e6e1c926a9e2aff2b/bookings-docs/6ae82cb4ff66d21760e368f7/de98ed1c-cbf8-4208-8c6a-8c867744c229.xls"
+  },
+  {
     "quoteId": "XQAMZLCL082624428M",
     "exportsInvoiceValue": 547.7500809,
     "shipper": "blu grape ventures",
@@ -670,6 +676,12 @@
     "exportsInvoiceValue": 128820.68,
     "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6b0e8dc234ffe0987f8dfc7f/09905ead-63d4-4563-a1cb-9c50fe0d669d-Invoice No.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626835M",
+    "exportsInvoiceValue": 2940.0,
+    "shipper": "cravium gourmet private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/bookings-docs/6ae192fe5093b2f24d0d2e32/a48eb5e5-bd80-4e50-8981-aaa297271511.xlsx"
   },
   {
     "quoteId": "XQAMZFCL122627863M",
@@ -904,12 +916,6 @@
     "exportsInvoiceValue": 26346.0,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6aa9084a4c6eea4dcecb9d00/22ef2f9e-dcb2-4f3a-a722-fb9345c2b34e-Import Commercial Invoice - Excel_XQAMZLCL092625356M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL112626971M",
-    "exportsInvoiceValue": 72996.7,
-    "shipper": "dom ventas india pvt ltd",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a43569e6e1c926a9e2aff2b/execution-documents/6ae82cb4ff66d21760e368f7/13b7a60b-7740-49b7-a5cf-9e2bd7d06927-Destination Invoice_XQAMZFCL112626971M.xls"
   },
   {
     "quoteId": "XQAMZLCL082623945M",
