@@ -18,10 +18,22 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=65ebfe1840ae489b155dfe16/execution-documents/6aa1249e63977ffd66c865e8/9a804522-5068-4005-86de-e545393cda09-Jumps_Auto_Invoice_CI2600000763.xlsx"
   },
   {
+    "quoteId": "XQAMZFCL092625726M",
+    "exportsInvoiceValue": 17311.0,
+    "shipper": "kent ro systems limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69a92863026c685ceb2fac7b/execution-documents/6ab62939185235cee16a7f46/6b78e4e1-8a09-40d4-be8c-80e0518d5911-INVOICE NO.xlsx"
+  },
+  {
     "quoteId": "XQAMZFCL112627094M",
     "exportsInvoiceValue": 153466.56,
     "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6aec24c5b5aefcfb0a544e81/a3ea0b70-a441-4632-b8ec-5406c9c2fa52-Invoice No.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628206M",
+    "exportsInvoiceValue": 142811.81,
+    "shipper": "Woldoshop GmbH",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=670d1566bbe15dbe3293a823/execution-documents/6b1fa80d57361cd1c8e021a6/aa1351c3-e7b7-4620-b638-c32ebf9dc31d-Woldoshop_Invoice_and_Packing_List_XQAMZFCL122628206M.xlsx"
   },
   {
     "quoteId": "XQAMZFCL112627254M",
@@ -64,12 +76,6 @@
     "exportsInvoiceValue": 58171.5,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6af43dd719ac421af692faae/e470b58e-9950-41b8-97d6-4373adbc78ff-Import Commercial Invoice - Excel_XQAMZFCL112627257M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL112627258M",
-    "exportsInvoiceValue": 91863.0,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6af44095603bd1035bc96b4e/6f9ea86c-631f-4f13-9707-6d459426c5e0-Import Commercial Invoice - Excel_XQAMZFCL112627258M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL092625074M",
@@ -384,22 +390,10 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6ab535b3f341d4f7b2d50f33/786658d4-7215-44d1-8a0a-474d9fd01bc3-Import Commercial Invoice - Excel_XQAMZFCL092625744M.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626532M",
-    "exportsInvoiceValue": 2904.96,
-    "shipper": "abc technologies",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69036ff10c84936a3bba7e96/bookings-docs/6ad5b31c8685b3dcb81c6993/cd9c3517-9afe-465e-a835-4321ebe8892b.xlsx"
-  },
-  {
     "quoteId": "XQLCL102626935",
     "exportsInvoiceValue": 14668.5,
     "shipper": "Katyani Exports (SVA Organics)",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6413ea6386f8f3d27a499d64/execution-documents/6ae56d9decbb94c67ffe6072/bb6dd532-e9de-4b4d-aae4-bd8f17e52991-Commercial Invoice SAN Group Biotech USA Inc.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626838M",
-    "exportsInvoiceValue": 5304.0,
-    "shipper": "art-manufacture-design (us) ltd.",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ae0b015a5396863df8a5765/execution-documents/6ae1a1d344ed495a0ad5f70d/6ec6c755-28f2-4326-9161-59c4b256248e-Export Commercial Invoice - Excel_XQAMZLCL102626838M.xlsx"
   },
   {
     "quoteId": "XQAMZFCL102626555M",
@@ -564,12 +558,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6819f708b326f93fa2eba6e6/bookings-docs/6b06bb2b5d7d5fe05dd4dd31/59fa9b81-7e42-4370-a1b8-6842f3b79237.pdf"
   },
   {
-    "quoteId": "XQAMZLCL112626979M",
-    "exportsInvoiceValue": 2067.0,
-    "shipper": "ekabhumi superfood private limited",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=695939d6423c93d250d87750/execution-documents/6ae83fed9cdfb23d829a8f59/23acd04a-3431-4abe-bdf0-7b1145b5a2dc-Export Commercial Invoice - Excel_XQAMZLCL112626979M.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL102626175M",
     "exportsInvoiceValue": 13873.2,
     "shipper": "meghala",
@@ -612,12 +600,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6af5502eb720b34d087bb945/39103cdd-9bea-41c9-99ba-fd629879a591-Import Commercial Invoice - Excel_XQAMZLCL112627279M.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627013M",
-    "exportsInvoiceValue": 64180.5,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6ae973865b37ee2e432c7002/29b24487-c096-44e5-a860-e3cf0a79c5bd-Import Commercial Invoice - Excel_XQAMZFCL112627013M.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL112627015M",
     "exportsInvoiceValue": 58546.5,
     "shipper": "Madan Mohan textiles",
@@ -628,12 +610,6 @@
     "exportsInvoiceValue": 79585.0,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6ae976d5af365bb1a997be2f/699b068a-21ae-4562-bf20-6a09f5f0ddbd-Import Commercial Invoice - Excel_XQAMZFCL112627017M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL112627016M",
-    "exportsInvoiceValue": 74286.5,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6ae97629ec554278979f0d60/3d10faaf-4d23-4e44-b941-c0756d08c207-Import Commercial Invoice - Excel_XQAMZFCL112627016M.xlsx"
   },
   {
     "quoteId": "XQAMZFCL112627377M",
@@ -886,12 +862,6 @@
     "exportsInvoiceValue": 2907.2,
     "shipper": "brainmart",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68de2a1be8219c897997d70a/execution-documents/6abf59ae5180f378d78e63f3/b22a0948-2978-4f42-8013-35be272d2611-Import Commercial Invoice - Excel_XQAMZLCL102625999M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626686M",
-    "exportsInvoiceValue": 139845.0,
-    "shipper": "matras exporters",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69e86dd9b3c806cd172ea0c0/execution-documents/6ad9e1d9a0b88ead253bd0a0/85960635-71fa-49e3-84e9-bf806fb87d7d-Excel Invoice -  ME2627-0053.xlsx"
   },
   {
     "quoteId": "XQAMZAIR0926215493",
