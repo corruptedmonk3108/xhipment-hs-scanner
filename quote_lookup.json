@@ -66,6 +66,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6accb336bfe39fc262587d69/bddd3f41-8fc3-43fd-a5b0-8e25110b011c-XQAMZLCL102626306M.xls"
   },
   {
+    "quoteId": "XQAMZLCL112627051M",
+    "exportsInvoiceValue": 4506.0,
+    "shipper": "amin international limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aeaa9594d47b7e3228b7179/execution-documents/6aeac98a39ae931185d20564/98725a78-fe19-4394-b306-8a8c66d6b42b-AI-105_Export_Invoice_and_Packing_List.xlsx"
+  },
+  {
     "quoteId": "XQLCL102626103",
     "exportsInvoiceValue": 2820.0,
     "shipper": "yutika natural private limited",
@@ -600,18 +606,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6af5502eb720b34d087bb945/39103cdd-9bea-41c9-99ba-fd629879a591-Import Commercial Invoice - Excel_XQAMZLCL112627279M.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627015M",
-    "exportsInvoiceValue": 58546.5,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6ae9759caf365bb1a9975512/c61a0e88-2947-4df0-a950-5de89ed5d4a4-Import Commercial Invoice - Excel_XQAMZFCL112627015M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL112627017M",
-    "exportsInvoiceValue": 79585.0,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6ae976d5af365bb1a997be2f/699b068a-21ae-4562-bf20-6a09f5f0ddbd-Import Commercial Invoice - Excel_XQAMZFCL112627017M.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL112627377M",
     "exportsInvoiceValue": 133254.2,
     "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
@@ -736,12 +730,6 @@
     "exportsInvoiceValue": 16628.75,
     "shipper": "Hypernikao Enterprises LLC",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69946b427a5be8c3581d7c52/execution-documents/6a917f093f0130a8820140f9/adfade74-fb40-4e4e-b80c-534cba6849d1-Leather_Hub_Invoice_LH1295-26-27_and_Packing_List_Fixed Up.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL112627018M",
-    "exportsInvoiceValue": 76688.5,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6ae9775eaf365bb1a9988c4b/787a9ae9-64ea-4365-81f6-e9466937bb8b-Import Commercial Invoice - Excel_XQAMZFCL112627018M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL082624353M",
