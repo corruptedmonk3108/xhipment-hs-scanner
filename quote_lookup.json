@@ -18,12 +18,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69a92863026c685ceb2fac7b/execution-documents/6ab62939185235cee16a7f46/6b78e4e1-8a09-40d4-be8c-80e0518d5911-INVOICE NO.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627094M",
-    "exportsInvoiceValue": 153466.56,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6aec24c5b5aefcfb0a544e81/a3ea0b70-a441-4632-b8ec-5406c9c2fa52-Invoice No.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL122628206M",
     "exportsInvoiceValue": 142811.81,
     "shipper": "Woldoshop GmbH",
@@ -850,11 +844,5 @@
     "exportsInvoiceValue": 27150.0,
     "shipper": "amit kumar",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=65cb2cedbe1a0c09b99e8d6b/execution-documents/6aae1ddb89d97305f872bf68/0b5e51f3-0ec0-4000-a277-4ba90d1cf085-Import Commercial Invoice - Excel_XQAMZLCL092625430M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL092625526M",
-    "exportsInvoiceValue": 6258.94,
-    "shipper": "kraftwares pvt ltd,",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aa288c86463f372a0c3e205/execution-documents/6ab22cf62f768e918bdf2a70/51ee74a9-1f57-438d-95a1-e6c6b2aac095-Import Commercial Invoice - Excel_XQAMZLCL092625526M.xlsx"
   }
 ]
