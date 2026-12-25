@@ -168,6 +168,18 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=66a7931f2136cefba1f88e98/execution-documents/6aeeda74747c8e665b2efba7/3e560031-795b-4638-be88-a4610a61153a-Commercial Invoice 161126AM_US STAR-XYGY6EJX7JRV4 (1).xlsx"
   },
   {
+    "quoteId": "XQAMZLCL112627164M",
+    "exportsInvoiceValue": 4070.0,
+    "shipper": "blend frend",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aedc9e6899c40b552d46009/execution-documents/6aedda79e15a39565141e53e/060bdbac-023c-447d-a8d8-12b05c387718-Export Commercial Invoice - Excel_XQAMZLCL112627164M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627696M",
+    "exportsInvoiceValue": 6723.36,
+    "shipper": "opro international ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=689d95f5dd669bdeda5e205c/execution-documents/6b0683a4a57b5484321d341b/ddaefc1d-d8c6-461e-8cb0-358e0c66e818-EXPORT Commercial Invoice_XQAMZLCL112627696M.XLSX"
+  },
+  {
     "quoteId": "XQAMZLCL102626818M",
     "exportsInvoiceValue": 1270.0,
     "shipper": "hardik",
@@ -412,12 +424,6 @@
     "exportsInvoiceValue": 17300.0,
     "shipper": "Alviora d.o.o.",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/bookings-docs/6ab6e2529d22bcf30ea9813c/01b7af4d-6889-4c87-9012-ebb964c4a40e.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626836M",
-    "exportsInvoiceValue": 1412.4,
-    "shipper": "rahul v",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=680ce9c993dca682d13ed157/execution-documents/6ae1a1590c65bf4fb79e592e/c99a325c-139a-41bc-8eb9-279a5ecd7f21-Export Commercial Invoice - Excel_XQAMZLCL102626836M.xlsx"
   },
   {
     "quoteId": "XQLCL092625794",
