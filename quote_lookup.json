@@ -1,5 +1,11 @@
 [
   {
+    "quoteId": "XQAMZLCL082624272M",
+    "exportsInvoiceValue": 802.5,
+    "shipper": "The Serene Atelier- Anamika Sharma",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6923f84e48c5ff0519d608e7/bookings-docs/6a846248fb19f4f30467604b/3cb2a39e-2298-44b5-ba9f-43975b795658.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL092625822M",
     "exportsInvoiceValue": 680.34,
     "shipper": "surinder enterprise",
@@ -10,6 +16,30 @@
     "exportsInvoiceValue": 17311.0,
     "shipper": "kent ro systems limited",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69a92863026c685ceb2fac7b/execution-documents/6ab62939185235cee16a7f46/6b78e4e1-8a09-40d4-be8c-80e0518d5911-INVOICE NO.xlsx"
+  },
+  {
+    "quoteId": "XQAMZAIR1226240088",
+    "exportsInvoiceValue": 1602.0,
+    "shipper": "Imagimake",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=65361d0abaaff8718950ced6/execution-documents/6b1f82b3eeeadae6b44c84b6/4400e6a4-872f-4135-af12-f42d66588b9c-CI XQAMZAIR1226240088 (Imagimake).xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627551M",
+    "exportsInvoiceValue": 75014.96,
+    "shipper": "Rainbow Chalk Markers Ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=66a7931f2136cefba1f88e98/execution-documents/6affff4f7702a6bc6099946c/ce5b91c5-99d1-4c97-b21b-8112d8337593-Export Commercial Invoice - Excel_XQAMZLCL112627551M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZAIR1226238775",
+    "exportsInvoiceValue": 17782.0,
+    "shipper": "fashionking brands pvt ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6960a018432aad3e7f15db14/execution-documents/6b1a551a3e7a9b3b5dc843c0/9266effd-1cf2-4ce1-986d-0fe5c3ba6da8-CI XQAMZAIR1226238775 (fashionking brands pvt ltd).xlsx"
+  },
+  {
+    "quoteId": "XQFCL112627253",
+    "exportsInvoiceValue": 29609.28,
+    "shipper": "detilish rugs",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6af436d3dbdf5eff1b8e72fd/120222f1-fdbb-4e90-af97-813549070fcd-XQFCL112627253_INV.xls"
   },
   {
     "quoteId": "XQAMZLCL112627528M",
@@ -34,6 +64,12 @@
     "exportsInvoiceValue": 45810.75,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6accb336bfe39fc262587d69/bddd3f41-8fc3-43fd-a5b0-8e25110b011c-XQAMZLCL102626306M.xls"
+  },
+  {
+    "quoteId": "XQFCL122628017",
+    "exportsInvoiceValue": 48414.45,
+    "shipper": "J&J ARONIA TRADING INC",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68887b4ec734b267a9719ca8/execution-documents/6b131323ef234e334338430c/3809190c-4f20-48ed-b6ad-971fe62e0f86-Aronia_Invoice_and_Packing_List_XQFCL122628017.xlsx"
   },
   {
     "quoteId": "XQAMZLCL122627948M",
@@ -178,6 +214,12 @@
     "exportsInvoiceValue": 6723.36,
     "shipper": "opro international ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=689d95f5dd669bdeda5e205c/execution-documents/6b0683a4a57b5484321d341b/ddaefc1d-d8c6-461e-8cb0-358e0c66e818-EXPORT Commercial Invoice_XQAMZLCL112627696M.XLSX"
+  },
+  {
+    "quoteId": "XQAMZAIR1226240499",
+    "exportsInvoiceValue": 4745.0,
+    "shipper": "fashionking brands pvt ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6960a018432aad3e7f15db14/execution-documents/6b216063f92f3a18e0c3955e/66555954-ca1d-4f05-a2e8-c5c51443d76f-CI XQAMZAIR1226240499 (fashionking brands pvt ltd).xlsx"
   },
   {
     "quoteId": "XQAMZLCL102626818M",
@@ -450,12 +492,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6960a018432aad3e7f15db14/bookings-docs/6b13de6a5e98ad509a15ccf1/9980552d-4026-4c01-909f-fbd8c3e4a2c0.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL082624272M",
-    "exportsInvoiceValue": 802.5,
-    "shipper": "mr. samar gupta",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6923f84e48c5ff0519d608e7/bookings-docs/6a846248fb19f4f30467604b/3cb2a39e-2298-44b5-ba9f-43975b795658.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL112627711M",
     "exportsInvoiceValue": 2843.6,
     "shipper": "henry watson's potteries ltd",
@@ -508,12 +544,6 @@
     "exportsInvoiceValue": 14847.15,
     "shipper": "sky high beauty ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6883acac1489bc47f1b7fb88/execution-documents/6afd51726d7530ce35ec8a5e/14558a8b-41fa-4845-a716-cfdaa8c260c4-EXPORT Commercial Invoice_XQAMZLCL112627451M (1).xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626753M",
-    "exportsInvoiceValue": 2243.52,
-    "shipper": "mr. kalpesh",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6845299e663d2806902951ed/execution-documents/6adee4141844844a4fff0833/e6ab2651-a571-4874-aeb5-6ac86a1e56b2-Export Commercial Invoice - Excel_XQAMZLCL102626753M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL112627279M",
