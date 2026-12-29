@@ -240,16 +240,28 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64c25f2dc4306589faacd061/execution-documents/6af3cec76914f241dd4fe7ec/f349afef-f2cc-4543-904c-3c7713739663-Export Commercial Invoice - Excel_XQAMZLCL112627242M.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627687M",
-    "exportsInvoiceValue": 83598.0,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b067677b48f7d751df347b0/06f9a630-8068-46bc-bfa0-5526e882dad5-Import Commercial Invoice - Excel_XQAMZFCL112627687M.xlsx"
+    "quoteId": "XQAMZAIR1126235062",
+    "exportsInvoiceValue": 1427.0,
+    "shipper": "jns",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=654b682c92b03062182fe84d/bookings-docs/6b06c43005d8a495dabbdbc9/4e67472c-bddd-4d9e-a686-47c300cbcc5c.XLSX"
   },
   {
-    "quoteId": "XQAMZFCL112627688M",
-    "exportsInvoiceValue": 85197.5,
-    "shipper": "Madan Mohan textiles",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b0676f5a57b54843219189f/d66d90f8-0eae-4b27-9b47-748b58ca606b-Import Commercial Invoice - Excel_XQAMZFCL112627688M.xlsx"
+    "quoteId": "XQAMZAIR1226236423",
+    "exportsInvoiceValue": 82.4,
+    "shipper": "vega enterprises",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69c3da58718c681579810808/execution-documents/6b0e9f182c55e7f2dc4cd378/86ac34e6-0482-4ed0-a06c-4f8d8a47f95b-CI XQAMZAIR1226236423 (vega enterprises).XLSX"
+  },
+  {
+    "quoteId": "XQAMZAIR1226236449",
+    "exportsInvoiceValue": 1257.0,
+    "shipper": "shubham sharma",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aad82d41828dcb0beea4429/execution-documents/6b0ea4110020e0fa5e4f13dd/2978c61d-632c-4861-bf1d-c08b3e689e6d-CI XQAMZAIR1226236449 (shubham sharma).xlsx"
+  },
+  {
+    "quoteId": "XQAMZAIR1226239859",
+    "exportsInvoiceValue": 5475.0,
+    "shipper": "jj apparels private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b1d28fc1261d6fb5b6bab7b/execution-documents/6b1d29011261d6fb5b6bab8a/ba14d3e3-c5ce-40b1-af99-c06bed0fa6d3-IOR CI XQAMZAIR1226239859 (jj apparels private limited).xlsx"
   },
   {
     "quoteId": "XQAMZFCL112627689M",
@@ -388,12 +400,6 @@
     "exportsInvoiceValue": 2140.0,
     "shipper": "shubham sharma",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aad82d41828dcb0beea4429/execution-documents/6b082ae794b3bfc39ed89359/53021ae3-ead0-4ed5-8705-8de005c970c1-CI XQAMZAIR1126235600 (shubham sharma).xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL092625744M",
-    "exportsInvoiceValue": 31073.0,
-    "shipper": "detilish rugs",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6ab535b3f341d4f7b2d50f33/786658d4-7215-44d1-8a0a-474d9fd01bc3-Import Commercial Invoice - Excel_XQAMZFCL092625744M.xlsx"
   },
   {
     "quoteId": "XQAMZFCL102626555M",
