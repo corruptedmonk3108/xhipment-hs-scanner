@@ -6,12 +6,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6923f84e48c5ff0519d608e7/bookings-docs/6a846248fb19f4f30467604b/3cb2a39e-2298-44b5-ba9f-43975b795658.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL092625822M",
-    "exportsInvoiceValue": 680.34,
-    "shipper": "surinder enterprise",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6958d88589c4ca36f079e55b/bookings-docs/6ac0a44a0a98aa2eb5f958e6/49cd1a2f-5ec4-47f4-96aa-f59447c0542a.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL092625726M",
     "exportsInvoiceValue": 17311.0,
     "shipper": "kent ro systems limited",
@@ -72,12 +66,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68887b4ec734b267a9719ca8/execution-documents/6b131323ef234e334338430c/3809190c-4f20-48ed-b6ad-971fe62e0f86-Aronia_Invoice_and_Packing_List_XQFCL122628017.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL122627948M",
-    "exportsInvoiceValue": 4061.26,
-    "shipper": "ecom stream ltd/hsp couriers",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b106d2cfdf852514ac2d831/bookings-docs/6b1113ce829d009f93d1e37e/655aa8e6-e56a-4f1d-99a8-43871bd4ac3c.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL092625074M",
     "exportsInvoiceValue": 2664.9,
     "shipper": "indus consumer products pvt ltd;",
@@ -100,12 +88,6 @@
     "exportsInvoiceValue": 1102.71,
     "shipper": "dom ventas india pvt ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a43569e6e1c926a9e2aff2b/execution-documents/6abde6c3bed185ad82126352/efd9927f-db55-4756-b506-d15932d24385-Export Commercial Invoice - Excel_XQAMZLCL092625956M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626348M",
-    "exportsInvoiceValue": 519.14,
-    "shipper": "surinder enterprise",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6958d88589c4ca36f079e55b/execution-documents/6ad09754c939295f255745a0/20006513-d59d-4f66-9b50-c49567aa2c82-Surinder_Enterprises_Invoice_SEAUS49_and_Packing_List_Fixed.xlsx"
   },
   {
     "quoteId": "XQAMZLCL112627848M",
@@ -264,6 +246,24 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b1d28fc1261d6fb5b6bab7b/execution-documents/6b1d29011261d6fb5b6bab8a/ba14d3e3-c5ce-40b1-af99-c06bed0fa6d3-IOR CI XQAMZAIR1226239859 (jj apparels private limited).xlsx"
   },
   {
+    "quoteId": "XQLCL102626630",
+    "exportsInvoiceValue": 1950.0,
+    "shipper": "Alviora d.o.o.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a017bc1316c1e11fb3960ad/execution-documents/6ad8ba86a44eed6f9febc12c/4c040562-caa6-40e6-b9a3-3f8ba874d50c-Export Commercial Invoice - Excel_XQLCL102626630.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626837M",
+    "exportsInvoiceValue": 4644.35,
+    "shipper": "deepika dhiman",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6769167f402f4af88d45a1b2/execution-documents/6ae49a2a02faf4ae8b1c1532/86aa0d6d-a471-45bd-aae1-9d6256460091-Export_Invoice_and_Packing_List_with_Weights_XQAMZLCL102626837M (1).xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL122627948M",
+    "exportsInvoiceValue": 4061.26,
+    "shipper": "ecom stream ltd/hsp couriers",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b106d2cfdf852514ac2d831/bookings-docs/6b1113ce829d009f93d1e37e/dd9d207e-4f21-4547-af35-9adafafc104c.xlsx"
+  },
+  {
     "quoteId": "XQAMZFCL112627689M",
     "exportsInvoiceValue": 102090.0,
     "shipper": "Madan Mohan textiles",
@@ -276,10 +276,28 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b0677f6b48f7d751df3921d/6b7cfe0a-fefc-4b80-b922-5137fd0a602e-Import Commercial Invoice - Excel_XQAMZFCL112627689M.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL112627246M",
+    "exportsInvoiceValue": 7999.9,
+    "shipper": "brainmart",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68de2a1be8219c897997d70a/execution-documents/6af414cfdbdf5eff1b7a389b/faa5f5f3-9c4e-4732-b46e-2d5609321fd3-Import Commercial Invoice - Excel_XQAMZLCL112627246M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL112627690M",
     "exportsInvoiceValue": 26916.0,
     "shipper": "Madan Mohan textiles",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b06792bb48f7d751df3dd7c/ebbcbbbd-5764-40ec-bbe5-015f22d6086f-Import Commercial Invoice - Excel_XQAMZLCL112627690M (1).xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627194M",
+    "exportsInvoiceValue": 2316.0,
+    "shipper": "solstice traders",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69bb88083ba628af24ed079f/execution-documents/6af15e6aa3e9c1eabe169df1/fd4da5e2-b43c-4a4f-a9b0-629133c3e9ae-Export Commercial Invoice - Excel_XQAMZLCL112627194M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627320M",
+    "exportsInvoiceValue": 4212.0,
+    "shipper": "overseas tradex",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6874c3a7d004b2dc7a2a6480/execution-documents/6af6e46765a8316ec8097db9/97920a88-5d34-456b-8abd-f3f9169db4e6-Import Commercial Invoice - Excel_XQAMZLCL112627320M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL122627876M",
@@ -318,16 +336,28 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ae49b70d9cfd4f1b89660c7/execution-documents/6ae8190d170831629e8e9c34/70172c3e-6560-49b0-a582-052fa6793181-Import Commercial Invoice - Excel_XQAMZLCL112626958M.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627232M",
-    "exportsInvoiceValue": 154968.42,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6af30311e6c6e94fe03de42f/23fbafe7-b388-4317-84c9-425db4077793-Invoice No.xlsx"
+    "quoteId": "XQAMZLCL112627354M",
+    "exportsInvoiceValue": 1384.0,
+    "shipper": "gaurav nath",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aa8e5a3e45b9dc7aead5af0/execution-documents/6afa92b072ec62ec97df220b/28a38655-811e-425c-acbf-53d7123c5637-Export Commercial Invoice - Excel_XQAMZLCL112627354M.xlsx"
   },
   {
-    "quoteId": "XQAMZFCL112627233M",
-    "exportsInvoiceValue": 163516.4,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6af30366e6c6e94fe03e1639/ebcb600c-5317-4244-b054-ea898e70c851-Invoice No.xlsx"
+    "quoteId": "XQAMZLCL112627362M",
+    "exportsInvoiceValue": 3780.0,
+    "shipper": "sabah khan",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67d9d08241956f7c88b98fe3/execution-documents/6afabbbab3bfbc6b3acc7d3e/97884cbc-c2b3-4c7e-881d-c1706ad2443d-Import Commercial Invoice - Excel_XQAMZLCL112627362M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627367M",
+    "exportsInvoiceValue": 22998.0,
+    "shipper": "vinay sharma",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6598c5e41413a98e20b687e7/execution-documents/6afaaf2b1c9155fb4fd4ff57/ee31bffb-daee-4e58-bfa3-2fada0437a5b-Export Commercial Invoice - Excel_XQAMZLCL112627367M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627405M",
+    "exportsInvoiceValue": 750.0,
+    "shipper": "yogimpressions",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67dd32cbba88061aa23b4449/execution-documents/6afbf9c29a47cd77c4423152/73ed1f71-6853-41e2-867a-aacda33ddf6f-Export Commercial Invoice - Excel_XQAMZLCL112627405M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL112626989M",
@@ -586,12 +616,6 @@
     "exportsInvoiceValue": 133813.32,
     "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6afac865b3bfbc6b3acfd476/66fab6f1-c026-4260-ba8a-ac9cc70cbe49-Invoice No.xlsx"
-  },
-  {
-    "quoteId": "XQLCL102626896",
-    "exportsInvoiceValue": 14875.0,
-    "shipper": "RSG DATA MANAGEMENT SERVICES PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67e24ba89b1b30c04a92a66f/execution-documents/6ae34e5161dc99f26f70c1fe/1dc9689a-acd6-4065-9877-802036d5afff-Export Commercial Invoice - Excel_XQLCL102626896.xlsx"
   },
   {
     "quoteId": "XQAMZFCL112627454M",
