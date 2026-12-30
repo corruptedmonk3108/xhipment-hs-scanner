@@ -360,6 +360,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67dd32cbba88061aa23b4449/execution-documents/6afbf9c29a47cd77c4423152/73ed1f71-6853-41e2-867a-aacda33ddf6f-Export Commercial Invoice - Excel_XQAMZLCL112627405M.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL112627433M",
+    "exportsInvoiceValue": 1323.0,
+    "shipper": "quaricle overseas pvt ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6afc35bc1a679ea703933c5e/execution-documents/6afd2ea01bd20d4f7f70c0e7/a2e6b27f-843c-4c02-9454-44d0d6e32263-Export Commercial Invoice - Excel_XQAMZLCL112627433M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL112626989M",
     "exportsInvoiceValue": 5902.0,
     "shipper": "aava india",
@@ -556,12 +562,6 @@
     "exportsInvoiceValue": 547.7500809,
     "shipper": "blu grape ventures",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a86a856364786065a03f5da/execution-documents/6a8c8fe6cc275de2607872c0/747c6214-fc4e-4558-a338-2d293c84db91-Export Commercial Invoice - Excel_XQAMZLCL082624428M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL112627378M",
-    "exportsInvoiceValue": 174541.28,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6afac582b3bfbc6b3acf8452/f5f439f7-3c02-43a4-b21f-50f56cfcb8ec-Invoice No.xlsx"
   },
   {
     "quoteId": "XQAMZFCL122627861M",
