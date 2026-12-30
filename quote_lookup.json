@@ -438,6 +438,30 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aad82d41828dcb0beea4429/execution-documents/6b082ae794b3bfc39ed89359/53021ae3-ead0-4ed5-8705-8de005c970c1-CI XQAMZAIR1126235600 (shubham sharma).xlsx"
   },
   {
+    "quoteId": "XQAMZLCL112627437M",
+    "exportsInvoiceValue": 396.87,
+    "shipper": "triaar trading co.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6af41f1a54e59d16ad80b1a7/execution-documents/6afd4c214e816b05dacb2f6e/23adcf83-aff3-4ca0-b595-f75e7c00c0a2-Export_Commercial_Invoice_XQAMZLCL112627437M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627499M",
+    "exportsInvoiceValue": 4140.0,
+    "shipper": "sabah khan",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67d9d08241956f7c88b98fe3/execution-documents/6affdd7121903213e7b10f0a/bd5ac5ba-de2a-442a-ae83-34c0639f4346-Import Commercial Invoice - Excel_XQAMZLCL112627499M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627539M",
+    "exportsInvoiceValue": 24823.91,
+    "shipper": "m/s al-habeebi international (ahi)",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68b5c49d5e131672d63ac575/execution-documents/6affd8ea7c40545b594108fd/a225e933-6cb7-4589-b22f-214e84e199af-Export Commercial Invoice - Excel_XQAMZLCL112627539M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627584M",
+    "exportsInvoiceValue": 250492.1104,
+    "shipper": "KRISHNA HANDICRAFTS TRADING PVT. LTD.",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67f0f1e6068dcc233f0fb232/execution-documents/6b011cbae3b6395370a2444e/6cfae5ae-c1d2-4811-a8c1-0267471f3206-Import_Commercial_Invoice_XQAMZLCL112627584M.xlsx"
+  },
+  {
     "quoteId": "XQAMZFCL102626555M",
     "exportsInvoiceValue": 31073.0,
     "shipper": "detilish rugs",
@@ -448,6 +472,18 @@
     "exportsInvoiceValue": 4792.4,
     "shipper": "BIOWEAVES RETAIL LLP",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6666c34a03e9e1801a16d7d1/execution-documents/6afc43f41a679ea7039918c4/28ca7123-82e4-4e11-8923-791ae44049ac-IOR CI XQAMZAIR1126232277 (BIOWEAVES RETAIL LLP).xlsm"
+  },
+  {
+    "quoteId": "XQAMZLCL112627598M",
+    "exportsInvoiceValue": 1386.0,
+    "shipper": "cravium gourmet private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/execution-documents/6b03d72ce4ee80cd4aee8486/e5521a11-52fc-4bd1-b836-a5c9cf1e721c-Consolidated-CI (9).xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627606M",
+    "exportsInvoiceValue": 21840.0,
+    "shipper": "Global Exim",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=664602ea5d52248b7e4aad43/execution-documents/6b03d712e4ee80cd4aee6d35/93ff612d-17c5-410a-9118-d0d06ffbc6be-Export Commercial Invoice - Excel_XQAMZLCL112627606M.xlsx"
   },
   {
     "quoteId": "XQAMZAIR1126232683",
