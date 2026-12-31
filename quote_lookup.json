@@ -42,12 +42,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=682f22265c045505bb3935ad/execution-documents/6afef7d8a22fa6918d0f3cbe/64c758cf-2638-4f24-b7cf-183d8545ea6e-Export Commercial Invoice - Excel_XQAMZLCL112627528M.xlsx"
   },
   {
-    "quoteId": "XQFCL112627265",
-    "exportsInvoiceValue": 20084.4,
-    "shipper": "apl",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67fa5fd2756c7f4294efeb3c/execution-documents/6af4820e09c43eebefb1124d/3c5de5c3-6f33-41b8-b52c-d023f4c554e1-Import_Commercial_Invoice_XQFCL112627265_with_Weights.xlsx"
-  },
-  {
     "quoteId": "XQLCL092625131",
     "exportsInvoiceValue": 5072.24,
     "shipper": "yutika natural private limited",
@@ -700,12 +694,6 @@
     "exportsInvoiceValue": 2581.0,
     "shipper": "javid s",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69da390bdd34a6a1be44e069/execution-documents/6a952a6c39568e518a7c936a/45bff9d6-fd09-4ac6-862a-8507868c26ed-EXPORT Commercial Invoice_XQAMZLCL082624677M_consolidated.xlsx"
-  },
-  {
-    "quoteId": "XQAMZFCL122627865M",
-    "exportsInvoiceValue": 154739.58,
-    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6b0e8f74ebb42d3907986dc7/5daf2160-07db-4764-b4d1-7adca7873293-Invoice No.xlsx"
   },
   {
     "quoteId": "XQAMZFCL122627867M",
