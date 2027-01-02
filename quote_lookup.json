@@ -6,6 +6,18 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6923f84e48c5ff0519d608e7/bookings-docs/6a846248fb19f4f30467604b/3cb2a39e-2298-44b5-ba9f-43975b795658.xlsx"
   },
   {
+    "quoteId": "XQAMZFCL122628182M",
+    "exportsInvoiceValue": 71190.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bacea5a822b5fd7327d67/cef59fbc-af45-42c5-a668-cce25d37b892-XQAMZFCL122628182M - 6CA6WUL7EZ.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628182M",
+    "exportsInvoiceValue": 71190.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bacea5a822b5fd7327d67/b40d02fd-f6c7-4b65-9cfb-d540830282b4-XQAMZFCL122628182M - GKT.xlsx"
+  },
+  {
     "quoteId": "XQAMZFCL092625726M",
     "exportsInvoiceValue": 17311.0,
     "shipper": "kent ro systems limited",
@@ -42,6 +54,12 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=682f22265c045505bb3935ad/execution-documents/6afef7d8a22fa6918d0f3cbe/64c758cf-2638-4f24-b7cf-183d8545ea6e-Export Commercial Invoice - Excel_XQAMZLCL112627528M.xlsx"
   },
   {
+    "quoteId": "XQAMZFCL122628182M",
+    "exportsInvoiceValue": 71190.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bacea5a822b5fd7327d67/ea1a873a-05ac-4eaf-9e79-7dba1f7e3794-XQAMZFCL122628182M - NSBL.xlsx"
+  },
+  {
     "quoteId": "XQLCL092625131",
     "exportsInvoiceValue": 5072.24,
     "shipper": "yutika natural private limited",
@@ -52,6 +70,36 @@
     "exportsInvoiceValue": 48414.45,
     "shipper": "J&J ARONIA TRADING INC",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68887b4ec734b267a9719ca8/execution-documents/6b131323ef234e334338430c/3809190c-4f20-48ed-b6ad-971fe62e0f86-Aronia_Invoice_and_Packing_List_XQFCL122628017.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628182M",
+    "exportsInvoiceValue": 71190.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bacea5a822b5fd7327d67/8b960637-18de-4ab0-adbe-4d691d78e27e-XQAMZFCL122628182M - 9TKPV.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628182M",
+    "exportsInvoiceValue": 71190.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bacea5a822b5fd7327d67/af6479f0-a656-472c-9ed8-b9f9db29d198-XQAMZFCL122628182M X9WQ.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628182M",
+    "exportsInvoiceValue": 71190.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bacea5a822b5fd7327d67/90dc9135-c44a-4015-9898-1a9a0de6cbba-XQAMZFCL122628182M -PRT.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627620M",
+    "exportsInvoiceValue": 4490.95,
+    "shipper": "hem corporation pvt",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a97db27dae80ac7f48627f1/execution-documents/6b0431f767b91ad2e3eebf07/db97d650-dfcf-4202-87ea-50ab52280009-TAAF ASSORTED DE 237.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627693M",
+    "exportsInvoiceValue": 52880.0,
+    "shipper": "ganpati scientifics",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b05d2bc1d193c0dcca89dfa/execution-documents/6b068902c884a3954d7cd10d/45a61ade-dbfc-4a00-b4a0-5fe712aa1cc1-GSEXPO2627015 Import Invoice.xlsx"
   },
   {
     "quoteId": "XQAMZLCL092625074M",
@@ -70,6 +118,12 @@
     "exportsInvoiceValue": 2633.69,
     "shipper": "jonathan riches",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6ab2456997060c730139d2e6/execution-documents/6b0a79f5dad3dc62da172b1c/0f6865a4-869d-4211-9773-d1b2329e492a-Export Commercial Invoice - Excel_XQAMZLCL112627804M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627729M",
+    "exportsInvoiceValue": 1869.0,
+    "shipper": "ekabhumi superfood private limited",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=695939d6423c93d250d87750/execution-documents/6b071857955dc1c0bbd2bdcd/c700bfdf-1d0d-4365-9918-67ebd420c937-Export Commercial Invoice - Excel_XQAMZLCL112627729M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL092625956M",
@@ -108,16 +162,16 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=686e7b1f8728165d6d14b7ae/execution-documents/6b09713f6e6bfc2f80679768/a58b14d5-8dea-4c05-b51f-bfc24d4434d0-MIE_Trade_Invoice_and_Packing_List_XQAMZFCL112627782M.xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1226240852",
-    "exportsInvoiceValue": 2340.31,
-    "shipper": "stephensons online ltd",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a5f8502188d68bcfc2142bd/execution-documents/6b22cfb48771576df9e04f2a/d1b78437-c5ff-4442-9757-14f28c4ba1da-CI XQAMZAIR1226240852 (stephensons online ltd).XLSX"
+    "quoteId": "XQAMZLCL122628183M",
+    "exportsInvoiceValue": 10309.5,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1badb65a822b5fd732b2af/1cf7e4c8-8b92-4147-a240-40c3a965901a-XQAMZLCL122628183M.xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1226240872",
-    "exportsInvoiceValue": 8526.38,
-    "shipper": "James White",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=662b7b0c14e68f9840106f9d/execution-documents/6b22e97ecba1bba8aaae02dc/09bdd4e4-a7bf-4474-a87d-74f9d39a5d2e-CI XQAMZAIR1226240872 (James White).XLSX"
+    "quoteId": "XQAMZLCL122628185M",
+    "exportsInvoiceValue": 86630.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1bae3d5a101475c38f2c25/641f0cf4-b845-4225-a0ef-e0a2fe26aa09-XQAMZLCL122628185M.xlsx"
   },
   {
     "quoteId": "XQAMZAIR1226239318",
@@ -126,34 +180,10 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b1bf338535691d596874d14/execution-documents/6b1bf33df76db3cd4d883e3b/801ae53f-a3b2-4aed-ae57-95fc2dc08f5a-CI XQAMZAIR1226239318 (zousz ltd co pick pack n post ltd).xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1226239911",
-    "exportsInvoiceValue": 575.2,
-    "shipper": "passionforperfume",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=687e28420f7a4019289d4165/execution-documents/6b1d54d9a49b7f4ca64775de/1bd2eaad-169c-4f90-ba3d-e05e9bd77ec2-CI XQAMZAIR1226239911 (passionforperfume).XLSX"
-  },
-  {
     "quoteId": "XQAMZLCL102626824M",
     "exportsInvoiceValue": 75014.96,
     "shipper": "Rainbow Chalk Markers Ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=66a7931f2136cefba1f88e98/execution-documents/6ae0df603482e91060d72fc3/38bdee21-c973-45f7-ae34-4da4f147d7c5-Export Commercial Invoice - Excel_XQAMZLCL102626824M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZAIR1226238957",
-    "exportsInvoiceValue": 5396.48,
-    "shipper": "rutherford wren",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a7f0654941968614a480ee7/execution-documents/6b1a9c896b27fb208552d92f/20e03e27-a850-4240-bcae-cdbd7504dbda-CI XQAMZAIR1226238957 (rutherford wren).xlsx"
-  },
-  {
-    "quoteId": "XQAMZAIR1226240048",
-    "exportsInvoiceValue": 512.35,
-    "shipper": "andrew",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a8b213fa034c38710d50012/execution-documents/6b1f0f4ba49b7f4ca64f5547/62bbc912-e505-4b5e-bcb8-cc3feae18d9f-CI XQAMZAIR1226240048 (andrew).xlsx"
-  },
-  {
-    "quoteId": "XQAMZAIR1226239319",
-    "exportsInvoiceValue": 2624.76,
-    "shipper": "zousz ltd c/o pick pack n post ltd",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b1bf338535691d596874d14/execution-documents/6b1bf33c535691d596874d23/35dab635-97a2-4788-9039-05cbd42d4f6c-CI XQAMZAIR1226239319 (zousz ltd co pick pack n post ltd).xlsx"
   },
   {
     "quoteId": "XQAMZLCL112627183M",
@@ -180,10 +210,34 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6960a018432aad3e7f15db14/execution-documents/6b216063f92f3a18e0c3955e/66555954-ca1d-4f05-a2e8-c5c51443d76f-CI XQAMZAIR1226240499 (fashionking brands pvt ltd).xlsx"
   },
   {
+    "quoteId": "XQAMZLCL122628186M",
+    "exportsInvoiceValue": 10414.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1baf6b89cfb6867f156396/609c75d0-a8a3-4419-83c0-42da427098dc-XQAMZLCL122628186M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL122628187M",
+    "exportsInvoiceValue": 93922.0,
+    "shipper": "Madan Mohan textiles",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64439ee4dd743bd4c1ef60b6/execution-documents/6b1baff9ea10c5143da15e25/532f5256-a15c-4448-8d75-abf80d897200-XQAMZLCL122628187M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628093M",
+    "exportsInvoiceValue": 190655.82,
+    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6b18c0d08177c613d88c3a86/3ffd453a-ead4-4071-a52e-487763293c61-XQAMZFCL122628093M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL102626818M",
     "exportsInvoiceValue": 1270.0,
     "shipper": "hardik",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69be5c943d2f7848f1e64407/execution-documents/6ae0abf93482e91060d59beb/f292ab4f-1e5c-40b6-969a-68d3613efc49-Export Commercial Invoice - Excel_XQAMZLCL102626818M (1).xlsx"
+  },
+  {
+    "quoteId": "XQAMZFCL122628094M",
+    "exportsInvoiceValue": 142128.04,
+    "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6b18c11d38b1f651b362816b/d7550806-65ca-42aa-8b5d-9ec566ddda5e-XQAMZFCL122628094M.xlsx"
   },
   {
     "quoteId": "XQAMZLCL112627292M",
@@ -214,6 +268,12 @@
     "exportsInvoiceValue": 1257.0,
     "shipper": "shubham sharma",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aad82d41828dcb0beea4429/execution-documents/6b0ea4110020e0fa5e4f13dd/2978c61d-632c-4861-bf1d-c08b3e689e6d-CI XQAMZAIR1226236449 (shubham sharma).xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112626955M",
+    "exportsInvoiceValue": 764.17,
+    "shipper": "trendybiz trading & consutlancy llp",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6644784a8c58ffb0345c56a4/execution-documents/6aeac56c7d8def078b5be384/92349c92-393e-477f-a515-2d1cddcb6730-EXPORT Commercial Invoice_XQAMZLCL112626955M.xlsx"
   },
   {
     "quoteId": "XQAMZAIR1226239859",
@@ -318,16 +378,40 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67dd32cbba88061aa23b4449/execution-documents/6afbf9c29a47cd77c4423152/73ed1f71-6853-41e2-867a-aacda33ddf6f-Export Commercial Invoice - Excel_XQAMZLCL112627405M.xlsx"
   },
   {
+    "quoteId": "XQAMZFCL122628056M",
+    "exportsInvoiceValue": 47157.6,
+    "shipper": "propelus",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a6140eabe25c88f7d322571/execution-documents/6b16976413ea642cec037bd2/2aa253c6-8858-4941-bcea-c4cc6839d2a1-XQAMZFCL122628056M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL112627433M",
     "exportsInvoiceValue": 1323.0,
     "shipper": "quaricle overseas pvt ltd",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6afc35bc1a679ea703933c5e/execution-documents/6afd2ea01bd20d4f7f70c0e7/a2e6b27f-843c-4c02-9454-44d0d6e32263-Export Commercial Invoice - Excel_XQAMZLCL112627433M.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL112626982M",
+    "exportsInvoiceValue": 1908.0,
+    "shipper": "Yutika Natural Pvt Ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=65211bbe15e2b3a3242ee1cb/execution-documents/6aead5db3b5bfb8f5028e20f/9acd40d2-c1d9-45f5-9917-c0ec94a12994-Export Commercial Invoice - Excel_XQAMZLCL112626982M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627057M",
+    "exportsInvoiceValue": 2926.8,
+    "shipper": "ashrav ecom",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67ac9c356a5e706e64f5e0e3/execution-documents/6aedc10f422f08e2c0d96039/f5223e44-8fd0-47d5-a983-4b274d0c4843-Import Commercial Invoice - Excel_XQAMZLCL112627057M (1).xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL112626989M",
     "exportsInvoiceValue": 5902.0,
     "shipper": "aava india",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691f0c6a0ace402a9c1dc404/execution-documents/6ae9cbeb68daf3cd68a5fc0a/a9be28d5-8660-43aa-aeb7-f08d03cd91be-Export Commercial Invoice - Excel_XQAMZLCL112626989M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL112627206M",
+    "exportsInvoiceValue": 9496.0,
+    "shipper": "esse dew",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=68e6509fbb9395760f86f5a9/execution-documents/6af1ca2c27727562d639ea4c/a6b658ea-9a52-4c84-b851-9c3b2ade369c-Export Commercial Invoice - Excel_XQAMZLCL112627206M.xls"
   },
   {
     "quoteId": "XQAMZLCL112627442M",
@@ -342,6 +426,18 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6915ad32da5064f10d1c5da4/execution-documents/6ae9e52e4d47b7e32281eab9/1b69986c-b338-402c-ad63-26ddc98e3bd7-Export Commercial Invoice - Excel_XQAMZLCL112627035M.xls"
   },
   {
+    "quoteId": "XQAMZLCL112627340M",
+    "exportsInvoiceValue": 1540.0,
+    "shipper": "akriti online",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=686ab0e1018574c8e2bab4a4/execution-documents/6afa9f9aaa3ffb2bcaadd969/2927bb1a-b7a1-4eae-b2d7-d05acaac294d-EXPORT Commercial Invoice_XQAMZLCL112627340M.XLSX"
+  },
+  {
+    "quoteId": "XQAMZLCL122627932M",
+    "exportsInvoiceValue": 72146.07,
+    "shipper": "caterpillar signs pvt. ltd",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69a28dd5bd688ab6ee1e03ab/execution-documents/6b11134b829d009f93d1d519/2193a654-d587-4d57-83f9-057f6ee9c714-XQAMZLCL122627932M.xlsx"
+  },
+  {
     "quoteId": "XQAMZLCL112627036M",
     "exportsInvoiceValue": 3640.512932,
     "shipper": "Jagdamba Marble Handicrafts",
@@ -352,6 +448,18 @@
     "exportsInvoiceValue": 6012.0,
     "shipper": "logesh velusamy",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aec8d694465d02ecba1d38a/execution-documents/6aed6462d1ab11a29f96ef8c/511fd50d-be60-479b-82b9-d5636f597eb5-Import Commercial Invoice - Excel_XQAMZLCL112627129M.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL122627986M",
+    "exportsInvoiceValue": 16627.11,
+    "shipper": "Solino Home",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=64a6af4fb03bfab1854edcb1/execution-documents/6b12966d08dd992ae801628b/ea7b2061-a384-43ec-a785-fb886c10fba6-XQAMZLCL122627986M.xlsx"
+  },
+  {
+    "quoteId": "XQLCL112627373",
+    "exportsInvoiceValue": 38880.0,
+    "shipper": "Katyani Exports (SVA Organics)",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6413ea6386f8f3d27a499d64/execution-documents/6afab12f1c9155fb4fd51330/79dcd652-fa32-46dc-93d8-40da401b48d9-Commercial invoice Bio Huma Netics New Name 478.xlsx"
   },
   {
     "quoteId": "XQLCL092625551",
@@ -376,12 +484,6 @@
     "exportsInvoiceValue": 1976.0,
     "shipper": "the leather cart",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6abcc01d7c926573fd121f98/bookings-docs/6ac501bedaf401d91b0b9721/d3bfb45b-137c-484e-b1c0-aa63d917cdf6.xlsx"
-  },
-  {
-    "quoteId": "XQAMZAIR1126235600",
-    "exportsInvoiceValue": 2140.0,
-    "shipper": "shubham sharma",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6aad82d41828dcb0beea4429/execution-documents/6b082ae794b3bfc39ed89359/53021ae3-ead0-4ed5-8705-8de005c970c1-CI XQAMZAIR1126235600 (shubham sharma).xlsx"
   },
   {
     "quoteId": "XQAMZLCL112627437M",
@@ -414,34 +516,16 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6ad5ff0ea512552681fa5e83/8383138e-5b8e-48cf-80b9-c882bd95d5cf-XQAMZFCL102626555M_INVOICE.xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1126232277",
-    "exportsInvoiceValue": 4792.4,
-    "shipper": "BIOWEAVES RETAIL LLP",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6666c34a03e9e1801a16d7d1/execution-documents/6afc43f41a679ea7039918c4/28ca7123-82e4-4e11-8923-791ae44049ac-IOR CI XQAMZAIR1126232277 (BIOWEAVES RETAIL LLP).xlsm"
-  },
-  {
     "quoteId": "XQAMZLCL112627598M",
     "exportsInvoiceValue": 1386.0,
     "shipper": "cravium gourmet private limited",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=67c7f5533090171811a9d0fd/execution-documents/6b03d72ce4ee80cd4aee8486/e5521a11-52fc-4bd1-b836-a5c9cf1e721c-Consolidated-CI (9).xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1126232683",
-    "exportsInvoiceValue": 1880.0,
-    "shipper": "saurabh gargatte",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69f351199078e78014f22f16/bookings-docs/6afdbafee9bf3f34e54d270e/0e034c0f-544a-469b-9289-f55eeb358dc6.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL122627874M",
     "exportsInvoiceValue": 159247.9,
     "shipper": "NMK TEXTILE MILLS INDIA PVT LTD",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=647594734988569a71a54341/execution-documents/6b0e9c1e2c55e7f2dc491bd5/1e7c7d7d-5ce3-416c-a76f-12b724b45ee0-CDC Working Cont CSGU7773390.xlsx"
-  },
-  {
-    "quoteId": "XQAMZAIR1126232491",
-    "exportsInvoiceValue": 765.0,
-    "shipper": "dhrutenkumar kumbhani",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a55c72236ae0f22be138855/bookings-docs/6afd54309dbf550a5a8be6b8/52f101d6-8486-4049-9b72-6e81b27d90ef.xlsx"
   },
   {
     "quoteId": "XQAMZFCL122627875M",
@@ -510,12 +594,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=653ba8e9f6b885ea6afa866c/execution-documents/6afc0574434904f109ca7ac7/8b039275-e5f9-4489-98f6-b260155bff63-Export Commercial Invoice - Excel_XQAMZLCL112627408M.xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1226240265",
-    "exportsInvoiceValue": 579.6,
-    "shipper": "clarimond ltd",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6b1a1df31e928bf28b278a8f/bookings-docs/6b201a6137d8c644d4c4041d/3d17311a-cd08-4c47-a904-e574119c00ce.XLSX"
-  },
-  {
     "quoteId": "XQAMZLCL112627605M",
     "exportsInvoiceValue": 29911.68,
     "shipper": "1 a commerce",
@@ -528,28 +606,10 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=689b12721e6c34a11c3896da/execution-documents/6b05530ee943f25e270bd34a/8b51b1f8-3672-4c9a-83f4-692d80e77be4-Export Commercial Invoice - Excel_XQAMZLCL112627659M.xlsx"
   },
   {
-    "quoteId": "XQAMZAIR1226240736",
-    "exportsInvoiceValue": 1168.8,
-    "shipper": "jonathan francis",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a8334b3f176715f6e481120/execution-documents/6b225f2e3b2a53caf2900058/913907c6-65de-4fdf-9db3-0ec482c70615-CI XQAMZAIR1226240736 (jonathan francis).XLSX"
-  },
-  {
-    "quoteId": "XQAMZAIR1226240530",
-    "exportsInvoiceValue": 418.2,
-    "shipper": "andrew",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a8b213fa034c38710d50012/execution-documents/6b21e42ce1b76c044200176f/9142a830-ec90-4b1a-a8ed-1a686c9b5d22-CI XQAMZAIR1226240530 (andrew).xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL112627142M",
     "exportsInvoiceValue": 4644.54,
     "shipper": "t & d pharma",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6981fe0e702ca5ae4ff9fc35/execution-documents/6aed8b23382dbe9cf38f7d78/748f0222-ebb2-4e02-a14d-f54ff03662f7-Commercial Invoice_XQAMZLCL112627142M.xlsx"
-  },
-  {
-    "quoteId": "XQAMZAIR1126235045",
-    "exportsInvoiceValue": 1215.0,
-    "shipper": "farhan",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6819f708b326f93fa2eba6e6/bookings-docs/6b06bb2b5d7d5fe05dd4dd31/59fa9b81-7e42-4370-a1b8-6842f3b79237.pdf"
   },
   {
     "quoteId": "XQAMZLCL112627223M",
